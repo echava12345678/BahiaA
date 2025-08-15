@@ -1,0 +1,11 @@
+# Ignorar carpetas de dependencias
+backend/node_modules/
+frontend/node_modules/
+
+# Ignorar archivos de configuración de entorno
+backend/.env
+frontend/.env
+
+# Ignorar logs, archivos de sistema, etc.
+npm-debug.log
+.DS_Store
