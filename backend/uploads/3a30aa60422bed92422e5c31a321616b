@@ -1,0 +1,10 @@
+residente_id,nombre,depto,email,password,fecha_factura,monto_factura,estado_factura,concepto_factura
+1,Administrador,admin,admin@bahiaa.com,admin123,2025-07-01,0,pagada
+2,Ana Pérez,A101,ana@correo.com,clave123,2025-07-01,1200,pendiente
+2,Ana Pérez,A101,ana@correo.com,clave123,2025-06-01,1200,pagada
+3,Carlos Ruiz,A102,carlos@correo.com,clave456,2025-07-01,1200,pendiente
+4,Laura Gómez,A103,laura@correo.com,clave789,2025-06-01,2500,multa,pendiente
+4,Laura Gómez,A103,laura@correo.com,clave789,2025-06-01,1200,pagada,multa
+5,Pedro Sánchez,A104,pedro@correo.com,clave321,2025-07-01,1200,pendiente
+4,Laura Gómez,A103,laura@correo.com,clave789,2025-06-01,1200,pendiente
+4,Laura Gómez,A103,laura@correo.com,clave789,2025-06-01,1200,pagada,multa

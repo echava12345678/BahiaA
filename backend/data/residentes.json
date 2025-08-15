@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "nombre": "Administrador",
+    "depto": "admin",
+    "email": "admin@bahiaa.com",
+    "password": "admin123"
+  },
+  {
+    "id": "4",
+    "nombre": "Laura Gómez",
+    "depto": "A103",
+    "email": "laura@correo.com",
+    "password": "clave789"
+  },
+  {
+    "id": "8",
+    "nombre": "sandra",
+    "depto": "602",
+    "email": "sandra@gmail.com",
+    "password": "1234567"
+  },
+  {}
+]
